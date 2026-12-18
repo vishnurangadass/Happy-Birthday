@@ -69,9 +69,9 @@ const birthdayGifts = [
 ];
 
 const timeCapsules = [
-  { hint: "That first hello", label: "The beginning", message: "I didn't know it yet, but meeting you was the start of my favorite story.", photo: "../img/timeCapsules/beginning.jpg" },
-  { hint: "Our best little adventure", label: "Out and about", message: "Anywhere is a little more magical when I'm there with you.", photo: "../img/timeCapsules/out_all_about.jpg" },
-  { hint: "The moment I knew", label: "My person", message: "Somehow, being with you just feels like coming home.", photo: "../img/timeCapsules/with_mine.jpg" }
+  { hint: "That first hello", label: "The beginning", message: "I didn't know it yet, but meeting you was the start of my favorite story.", photo: "../img/beginning.jpg" },
+  { hint: "Our best little adventure", label: "Out and about", message: "Anywhere is a little more magical when I'm there with you.", photo: "../img/out_all_about.jpg" },
+  { hint: "The moment I knew", label: "My person", message: "Somehow, being with you just feels like coming home.", photo: "../img/with_mine.jpg" }
 ];
 
 const modal = document.querySelector("#modal");
