@@ -6,9 +6,9 @@ const birthdayQuotes = [
   "Here's to another year of your laugh, our adventures, and a lifetime of choosing each other.",
   "You are my sweetest hello, my safest home, and my happiest ever after."
 ];
-
+console.log("test")
 const galleryPhotos = [
-  { src: "../img/galleryPhotos/one.png", caption: "A shoreline, a favorite person" },
+  { src: ".../img/galleryPhotos/one.png", caption: "A shoreline, a favorite person" },
   { src: "../img/galleryPhotos/two.jpg", caption: "Right where I belong" },
   { src: "../img/galleryPhotos/three.jpg", caption: "The beginning of a beautiful year" },
   { src: "../img/galleryPhotos/four.jpg", caption: "A little closer to my favorite person" },
