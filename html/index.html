@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d6acec">
+  <meta name="description" content="A little birthday love letter, made just for you.">
+  <title>Advance Happy Birthday, Thangamey</title>
+<link href="https://googleapis.com" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../img/vd_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="landing-reveal" id="landing-reveal" aria-hidden="true">
+    <span>♡</span><span>✦</span><span>♡</span><span>✨</span><span>♡</span>
+  </div>
+
+  <div class="access-gate" id="access-gate" hidden>
+    <section class="access-panel" aria-labelledby="gate-title">
+      <img class="gate-logo" src="../img/vd_logo.png" alt="" aria-hidden="true">
+      <p class="eyebrow">A surprise made just for you</p>
+      <h1 id="gate-title">Our little secret</h1>
+      <p class="gate-copy">Enter our password to unlock your birthday surprise.</p>
+      <form class="password-form" id="password-form">
+        <label for="site-password">Our password</label>
+        <input id="site-password" name="password" type="password" autocomplete="current-password" placeholder="Type the secret password" required>
+        <p class="password-error" id="password-error" role="alert" hidden>That isn't quite right, my love. Try again ♡</p>
+        <button class="button button-primary" type="submit">Unlock my surprise <span aria-hidden="true">♡</span></button>
+      </form>
+      <p class="gate-footer">Only for you and me <span aria-hidden="true">✨</span></p>
+    </section>
+  </div>
+
+
+  <section class="countdown-screen" id="countdown-screen" aria-labelledby="countdown-title" tabindex="-1">
+    <div class="countdown-sparkles" aria-hidden="true"><span>✨</span><span>♡</span><span>🌙</span><span>✦</span><span>💜</span></div>
+    <div class="countdown-card">
+      <p class="eyebrow">Your surprise is getting ready</p>
+      <h1 id="countdown-title">A little more time,<br><span>thangamey</span></h1>
+      <p class="countdown-copy">your birthday moment begins in...</p>
+      <div class="countdown-units" role="timer" aria-label="Time remaining">
+        <div class="countdown-unit"><span id="countdown-days">00</span><small>days</small></div>
+        <span class="countdown-separator" aria-hidden="true">:</span>
+        <div class="countdown-unit"><span id="countdown-hours">00</span><small>hours</small></div>
+        <span class="countdown-separator" aria-hidden="true">:</span>
+        <div class="countdown-unit"><span id="countdown-minutes">00</span><small>minutes</small></div>
+        <span class="countdown-separator" aria-hidden="true">:</span>
+        <div class="countdown-unit"><span id="countdown-seconds">00</span><small>seconds</small></div>
+      </div>
+      <p class="countdown-date">December 17, 2026 <span>·</span> 2:00 PM IST</p>
+      <p class="countdown-love">Until then, keep a little space in your heart for me <span aria-hidden="true">💌</span></p>
+    </div>
+  </section>
+
+  <div id="birthday-site" hidden>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+  <header class="hero" id="home">
+    <div class="hero-sparkles" aria-hidden="true">
+      <span>✦</span><span>♡</span><span>✧</span><span>♡</span><span>✦</span><span>✧</span>
+    </div>
+    <p class="eyebrow hero-eyebrow">A little love letter for your special day</p>
+    <h1>Happy Birthday,<br><span>Thangamey💏</span></h1>
+    <p class="hero-copy">To my favorite person, my safest place, and the best part of every day.</p>
+    <button class="button button-primary hero-button" id="surprise-button" type="button">
+      Open your surprise <span aria-hidden="true">♡</span>
+    </button>
+    <a class="scroll-cue" href="#birthday-note" aria-label="Scroll to your birthday note">scroll to explore <span>↓</span></a>
+  </header>
+
+  <main>
+    <section class="section note-section reveal" id="birthday-note">
+      <div class="section-heading">
+        <p class="eyebrow">To the one who has my heart</p>
+        <h2>Today is all about <span>you</span></h2>
+      </div>
+      <article class="letter-card">
+        <span class="letter-heart" aria-hidden="true">♡</span>
+        <p class="letter-greeting">Thango,</p>
+        <p>Every year, the world gets a little brighter because it gets to celebrate you. Thank you for making ordinary days feel like our favorite story, for every laugh, every hug, and every beautiful little moment in between.</p>
+        <p>I hope this next trip around the sun brings you as much joy as you bring to everyone lucky enough to know you. I love you—today, tomorrow, and in every adventure still to come.</p>
+        <p class="letter-signoff">Forever yours <span>♡</span></p>
+      </article>
+    </section>
+
+    <section class="section quote-section reveal" id="love-notes">
+      <div class="section-heading">
+        <p class="eyebrow">A few things I want you to know</p>
+        <h2>Little notes, <span>big love</span></h2>
+      </div>
+      <div class="quote-card" aria-live="polite">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <p class="quote-text" id="quote-text"></p>
+        <p class="quote-count" id="quote-count"></p>
+        <div class="quote-controls">
+          <button class="round-button" id="quote-prev" type="button" aria-label="Previous love note">←</button>
+          <div class="quote-dots" id="quote-dots" aria-label="Love note position"></div>
+          <button class="round-button" id="quote-next" type="button" aria-label="Next love note">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section reveal" id="our-moments">
+      <div class="section-heading">
+        <p class="eyebrow">My favorite memories have you in them</p>
+        <h2>A gallery of <span>us</span></h2>
+        <p class="section-intro">Little snapshots of a love I’m so grateful for. Tap a photo to take a closer look.</p>
+      </div>
+      <div class="photo-grid" id="photo-grid"></div>
+    </section>
+
+    <section class="section slideshow-section reveal" id="our-story">
+      <div class="section-heading">
+        <p class="eyebrow">Twelve little moments, one big love</p>
+        <h2>Our story, <span>frame by frame</span></h2>
+        <p class="section-intro">Swipe through a few of my favorite memories. Each photo has a little note just for you.</p>
+      </div>
+      <div class="memory-slideshow" id="memory-slideshow" role="region" aria-label="Our photo story" tabindex="0">
+        <div class="slideshow-image-wrap" id="slideshow-image-wrap">
+          <img class="slideshow-image" id="slideshow-image" src="" alt="">
+          <div class="slideshow-shade" aria-hidden="true"></div>
+          <div class="slideshow-caption" aria-live="polite">
+            <p class="slideshow-count" id="slideshow-count"></p>
+            <p class="slideshow-note" id="slideshow-note"></p>
+          </div>
+          <button class="slideshow-arrow slideshow-prev" id="slideshow-prev" type="button" aria-label="Previous photo">‹</button>
+          <button class="slideshow-arrow slideshow-next" id="slideshow-next" type="button" aria-label="Next photo">›</button>
+        </div>
+        <div class="slideshow-dots" id="slideshow-dots" aria-label="Choose a photo"></div>
+        <p class="slideshow-hint">Swipe, tap the arrows, or use your keyboard <span aria-hidden="true">♡</span></p>
+      </div>
+    </section>
+
+    <section class="section memories-section reveal" id="little-secrets">
+      <div class="section-heading">
+        <p class="eyebrow">Just between us</p>
+        <h2>Our little <span>secrets</span></h2>
+        <p class="section-intro">A few favorite things, hidden in plain sight. Hover, tap, and see what’s inside.</p>
+      </div>
+      <div class="reveal-grid" id="reveal-grid"></div>
+    </section>
+
+    <section class="section gifts-section reveal" id="open-when">
+      <div class="section-heading">
+        <p class="eyebrow">A tiny present for every kind of day</p>
+        <h2>இதில் உனக்குப் பிடித்ததைத்  <span>தேர்ந்தெடு 💕</span></h2>
+        <p class="section-intro">Choose a gift. Each one comes with a note from me.</p>
+      </div>
+      <div class="gift-row" id="gift-row"></div>
+    </section>
+
+    <section class="section flip-section reveal" id="remember-when">
+      <div class="section-heading">
+        <p class="eyebrow">Three little time capsules</p>
+        <h2>Remember <span>when?</span></h2>
+        <p class="section-intro">Flip a card to revisit a moment I keep close to my heart.</p>
+      </div>
+      <div class="flip-grid" id="flip-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with all my love, just for you</p>
+    <button class="footer-heart" id="easter-egg" type="button" aria-label="Open one last secret"><img class="footer-logo" src="../img/vd_logo.png" alt=""></button>
+    <p class="footer-small">Happy birthday, Thangamey &#128536;</p>
+  </footer>
+
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Play birthday song" aria-pressed="false">
+    <span class="music-icon" aria-hidden="true">♫</span><span class="music-label">Music</span>
+  </button>
+  <!-- Add your own audio/song.mp3 file to enable the music button. -->
+  <audio id="birthday-audio" src="../audio/Usure Needhan Pulla.mp3" preload="none" loop></audio>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close dialog" data-close-modal>×</button>
+      <div class="modal-content" id="modal-content"></div>
+    </div>
+  </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
