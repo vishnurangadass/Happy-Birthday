@@ -8,7 +8,7 @@ const birthdayQuotes = [
 ];
 console.log("test")
 const galleryPhotos = [
-  { src: "../img/galleryPhotos/one.png", caption: "A shoreline, a favorite person" },
+  { src: ".../img/galleryPhotos/one.png", caption: "A shoreline, a favorite person" },
   { src: "../img/galleryPhotos/two.jpg", caption: "Right where I belong" },
   { src: "../img/galleryPhotos/three.jpg", caption: "The beginning of a beautiful year" },
   { src: "../img/galleryPhotos/four.jpg", caption: "A little closer to my favorite person" },
