@@ -8,58 +8,58 @@ const birthdayQuotes = [
 ];
 console.log("test")
 const galleryPhotos = [
-  { src: ".../img/galleryPhotos/one.png", caption: "A shoreline, a favorite person" },
-  { src: "../img/galleryPhotos/two.jpg", caption: "Right where I belong" },
-  { src: "../img/galleryPhotos/three.jpg", caption: "The beginning of a beautiful year" },
-  { src: "../img/galleryPhotos/four.jpg", caption: "A little closer to my favorite person" },
-  { src: "../img/galleryPhotos/five.jpg", caption: "A moment I'd relive" },
-  { src: "../img/galleryPhotos/six.jpg", caption: "My favorite kind of together" },
-  { src: "../img/galleryPhotos/seven.jpg", caption: "A day made brighter by you" },
-  { src: "../img/galleryPhotos/eight.jpg", caption: "A memory to keep close" },
-  { src: "../img/galleryPhotos/nine.jpg", caption: "The sweetest view" },
-  { src: "../img/galleryPhotos/ten.jpg", caption: "Every little moment matters" },
-  { src: "../img/galleryPhotos/eleven.jpg", caption: "My always and forever" },
-  { src: "../img/galleryPhotos/twelve.jpg", caption: "One of my happiest days" },
-  { src: "../img/galleryPhotos/thirteen.jpg", caption: "A little piece of our story" },
-  { src: "../img/galleryPhotos/fourteen.jpg", caption: "You make ordinary feel magic" },
-  { src: "../img/galleryPhotos/fifteen.jpg", caption: "A favorite moment with you" },
-  { src: "../img/galleryPhotos/sixteen.jpg", caption: "My heart feels at home" },
-  { src: "../img/galleryPhotos/seventeen.jpg", caption: "The best days are our days" },
-  { src: "../img/galleryPhotos/eighteen.jpg", caption: "A smile I never get tired of" },
-  { src: "../img/galleryPhotos/nineteen.jpg", caption: "My favorite person, always" },
-  { src: "../img/galleryPhotos/twenty.jpg", caption: "Another moment, just us" },
-  { src: "../img/galleryPhotos/twenty-one.jpg", caption: "A little more in love" },
-  { src: "../img/galleryPhotos/twenty-two.jpg", caption: "The world is better with you" },
-  { src: "../img/galleryPhotos/twenty-three.jpg", caption: "A day worth remembering" },
-  { src: "../img/galleryPhotos/twenty-four.jpg", caption: "My favorite adventure partner" },
-  { src: "../img/galleryPhotos/twenty-five.jpg", caption: "A moment I keep in my heart" },
-  { src: "../img/galleryPhotos/twenty-six.jpg", caption: "Still choosing you, every day" },
-  { src: "../img/galleryPhotos/twenty-seven.jpg", caption: "You are my happy place" },
-  { src: "../img/galleryPhotos/twenty-eight.jpg", caption: "A story I love living" },
-  { src: "../img/galleryPhotos/twenty-nine.jpg", caption: "You're my moon in every lifetime" },
-   { src: "../img/galleryPhotos/thirty.jpg", caption: "My favorite person in every frame" }
+  { src: "./img/galleryPhotos/one.png", caption: "A shoreline, a favorite person" },
+  { src: "./img/galleryPhotos/two.jpg", caption: "Right where I belong" },
+  { src: "./img/galleryPhotos/three.jpg", caption: "The beginning of a beautiful year" },
+  { src: "./img/galleryPhotos/four.jpg", caption: "A little closer to my favorite person" },
+  { src: "./img/galleryPhotos/five.jpg", caption: "A moment I'd relive" },
+  { src: "./img/galleryPhotos/six.jpg", caption: "My favorite kind of together" },
+  { src: "./img/galleryPhotos/seven.jpg", caption: "A day made brighter by you" },
+  { src: "./img/galleryPhotos/eight.jpg", caption: "A memory to keep close" },
+  { src: "./img/galleryPhotos/nine.jpg", caption: "The sweetest view" },
+  { src: "./img/galleryPhotos/ten.jpg", caption: "Every little moment matters" },
+  { src: "./img/galleryPhotos/eleven.jpg", caption: "My always and forever" },
+  { src: "./img/galleryPhotos/twelve.jpg", caption: "One of my happiest days" },
+  { src: "./img/galleryPhotos/thirteen.jpg", caption: "A little piece of our story" },
+  { src: "./img/galleryPhotos/fourteen.jpg", caption: "You make ordinary feel magic" },
+  { src: "./img/galleryPhotos/fifteen.jpg", caption: "A favorite moment with you" },
+  { src: "./img/galleryPhotos/sixteen.jpg", caption: "My heart feels at home" },
+  { src: "./img/galleryPhotos/seventeen.jpg", caption: "The best days are our days" },
+  { src: "./img/galleryPhotos/eighteen.jpg", caption: "A smile I never get tired of" },
+  { src: "./img/galleryPhotos/nineteen.jpg", caption: "My favorite person, always" },
+  { src: "./img/galleryPhotos/twenty.jpg", caption: "Another moment, just us" },
+  { src: "./img/galleryPhotos/twenty-one.jpg", caption: "A little more in love" },
+  { src: "./img/galleryPhotos/twenty-two.jpg", caption: "The world is better with you" },
+  { src: "./img/galleryPhotos/twenty-three.jpg", caption: "A day worth remembering" },
+  { src: "./img/galleryPhotos/twenty-four.jpg", caption: "My favorite adventure partner" },
+  { src: "./img/galleryPhotos/twenty-five.jpg", caption: "A moment I keep in my heart" },
+  { src: "./img/galleryPhotos/twenty-six.jpg", caption: "Still choosing you, every day" },
+  { src: "./img/galleryPhotos/twenty-seven.jpg", caption: "You are my happy place" },
+  { src: "./img/galleryPhotos/twenty-eight.jpg", caption: "A story I love living" },
+  { src: "./img/galleryPhotos/twenty-nine.jpg", caption: "You're my moon in every lifetime" },
+   { src: "./img/galleryPhotos/thirty.jpg", caption: "My favorite person in every frame" }
 ];
 
 const featuredSlides = [
-  { src: "../img/featuredImages/jan.jpg", caption: "என் வாழ்க்கையின் அழகான தொடக்கம் நீதான்! ❤️" },
-  { src: "../img/featuredImages/feb.jpg", caption: "காதல் என்ற வார்த்தைக்கு அர்த்தம் தந்தவள் நீதான்! 💕" },
-  { src: "../img/featuredImages/mar.jpg", caption: "உன் சிரிப்பில் தொலைந்த என் உலகம்! 🌸" },
-  { src: "../img/featuredImages/apr.jpg", caption: "மழைத்துளியாய் வந்தாய், மனதில் என்றும் தங்கிவிட்டாய்! 🌧️" },
-  { src: "../img/featuredImages/may.jpg", caption: "ஆயிரம் அழகுகள் இருந்தாலும், என் கண்களுக்கு அழகு நீதான்! 🌅" },
-  { src: "../img/featuredImages/jun.jpg", caption: "நிலவுக்கு ஒளி தேவையென்றால், எனக்கு நீ வேண்டும்! 🌙" },
-  { src: "../img/featuredImages/jul.jpg", caption: "எத்தனை மழைகள் வந்தாலும், உன் கைகளுக்குள் என் உலகம்! ☔" },
-  { src: "../img/featuredImages/aug.jpg", caption: "என் ஒவ்வொரு நாளையும் அழகாக்கும் தேவதை நீ! 🌷" },
-  { src: "../img/featuredImages/sep.jpg", caption: "கை கோர்த்து நடக்கும் தூரம் எவ்வளவாக இருந்தாலும், உன்னுடன் போதும்! 👫" },
-  { src: "../img/featuredImages/oct.jpg", caption: "காலங்கள் மாறினாலும், உன் மீதான காதல் மாறாது! 🍂" },
-  { src: "../img/featuredImages/nov.jpg", caption: "என் இருளிலும் ஒளியாக இருப்பவள் நீதான்! ✨" },
-  { src: "../img/featuredImages/dec.jpg", caption: "இந்த வருடத்தின் கடைசி நாளிலும், என் வாழ்நாளின் எல்லா நாட்களிலும் உன்னையே காதலிப்பேன்! ❤️" }
+  { src: "./img/featuredImages/jan.jpg", caption: "என் வாழ்க்கையின் அழகான தொடக்கம் நீதான்! ❤️" },
+  { src: "./img/featuredImages/feb.jpg", caption: "காதல் என்ற வார்த்தைக்கு அர்த்தம் தந்தவள் நீதான்! 💕" },
+  { src: "./img/featuredImages/mar.jpg", caption: "உன் சிரிப்பில் தொலைந்த என் உலகம்! 🌸" },
+  { src: "./img/featuredImages/apr.jpg", caption: "மழைத்துளியாய் வந்தாய், மனதில் என்றும் தங்கிவிட்டாய்! 🌧️" },
+  { src: "./img/featuredImages/may.jpg", caption: "ஆயிரம் அழகுகள் இருந்தாலும், என் கண்களுக்கு அழகு நீதான்! 🌅" },
+  { src: "./img/featuredImages/jun.jpg", caption: "நிலவுக்கு ஒளி தேவையென்றால், எனக்கு நீ வேண்டும்! 🌙" },
+  { src: "./img/featuredImages/jul.jpg", caption: "எத்தனை மழைகள் வந்தாலும், உன் கைகளுக்குள் என் உலகம்! ☔" },
+  { src: "./img/featuredImages/aug.jpg", caption: "என் ஒவ்வொரு நாளையும் அழகாக்கும் தேவதை நீ! 🌷" },
+  { src: "./img/featuredImages/sep.jpg", caption: "கை கோர்த்து நடக்கும் தூரம் எவ்வளவாக இருந்தாலும், உன்னுடன் போதும்! 👫" },
+  { src: "./img/featuredImages/oct.jpg", caption: "காலங்கள் மாறினாலும், உன் மீதான காதல் மாறாது! 🍂" },
+  { src: "./img/featuredImages/nov.jpg", caption: "என் இருளிலும் ஒளியாக இருப்பவள் நீதான்! ✨" },
+  { src: "./img/featuredImages/dec.jpg", caption: "இந்த வருடத்தின் கடைசி நாளிலும், என் வாழ்நாளின் எல்லா நாட்களிலும் உன்னையே காதலிப்பேன்! ❤️" }
 ];
 
 const secretMemories = [
-  { clue: "Hover to reveal our kind of perfect", message: "A quiet moment with you is still my favorite adventure.", photo: "../img/secretMemories/hand_heart.jpg" },
-  { clue: "A secret for your smile", message: "Your laugh is the sound I want in every room I call home.", photo: "../img/secretMemories/smile.png" },
-  { clue: "One more thing I adore", message: "No matter where life takes us, you are my favorite view.", photo: "../img/secretMemories/adore.jpg" },
-    { clue: "Tap to uncover a little reminder", message: "You make even the smallest things feel special.", photo: "../img/secretMemories/vote_finger.jpg" }
+  { clue: "Hover to reveal our kind of perfect", message: "A quiet moment with you is still my favorite adventure.", photo: "./img/secretMemories/hand_heart.jpg" },
+  { clue: "A secret for your smile", message: "Your laugh is the sound I want in every room I call home.", photo: "./img/secretMemories/smile.png" },
+  { clue: "One more thing I adore", message: "No matter where life takes us, you are my favorite view.", photo: "./img/secretMemories/adore.jpg" },
+    { clue: "Tap to uncover a little reminder", message: "You make even the smallest things feel special.", photo: "./img/secretMemories/vote_finger.jpg" }
 ];
 
 const birthdayGifts = [
@@ -69,9 +69,9 @@ const birthdayGifts = [
 ];
 
 const timeCapsules = [
-  { hint: "That first hello", label: "The beginning", message: "I didn't know it yet, but meeting you was the start of my favorite story.", photo: "../img/beginning.jpg" },
-  { hint: "Our best little adventure", label: "Out and about", message: "Anywhere is a little more magical when I'm there with you.", photo: "../img/out_all_about.jpg" },
-  { hint: "The moment I knew", label: "My person", message: "Somehow, being with you just feels like coming home.", photo: "../img/with_mine.jpg" }
+  { hint: "That first hello", label: "The beginning", message: "I didn't know it yet, but meeting you was the start of my favorite story.", photo: "./img/beginning.jpg" },
+  { hint: "Our best little adventure", label: "Out and about", message: "Anywhere is a little more magical when I'm there with you.", photo: "./img/out_all_about.jpg" },
+  { hint: "The moment I knew", label: "My person", message: "Somehow, being with you just feels like coming home.", photo: "./img/with_mine.jpg" }
 ];
 
 const modal = document.querySelector("#modal");
