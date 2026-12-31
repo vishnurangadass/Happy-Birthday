@@ -85,7 +85,7 @@ let countdownTimer;
 let countdownTransitionTimer;
 let countdownCompleting = false;
 
-const birthdayUnlockAt = new Date("2027-01-09T00:00:00+05:30").getTime();
+const birthdayUnlockAt = new Date("2027-01-09T05:00:00+05:30").getTime();
 const birthdayPageTitle = "Happy Birthday, Thangamey";
 document.title = Date.now() >= birthdayUnlockAt
   ? birthdayPageTitle
