@@ -85,7 +85,7 @@ let countdownTimer;
 let countdownTransitionTimer;
 let countdownCompleting = false;
 
-const birthdayUnlockAt = new Date("2026-12-18T17:45:00+05:30").getTime();
+const birthdayUnlockAt = new Date("2027-01-09T00:00:00+05:30").getTime();
 const birthdayPageTitle = "Happy Birthday, Thangamey";
 document.title = Date.now() >= birthdayUnlockAt
   ? birthdayPageTitle
@@ -97,7 +97,7 @@ const passwordForm = document.querySelector("#password-form");
 const passwordInput = document.querySelector("#site-password");
 const passwordError = document.querySelector("#password-error");
 const landingReveal = document.querySelector("#landing-reveal");
-const sitePassword = "deepikavishnu";
+const sitePassword = "thangamanapayan-nanu";
 const accessSessionKey = "birthday-site-access-granted";
 
 function runLandingReveal(callback) {
@@ -140,6 +140,7 @@ function showBirthdaySite() {
   window.clearInterval(countdownTimer);
   countdownScreen.hidden = true;
   birthdaySite.hidden = false;
+  void playBirthdayAudio();
   birthdaySite.classList.add("is-revealing");
   const hero = document.querySelector(".hero");
   hero.classList.remove("is-landed");
@@ -570,17 +571,22 @@ document.addEventListener("keydown", (event) => {
 
 const audio = document.querySelector("#birthday-audio");
 const musicToggle = document.querySelector("#music-toggle");
+
+async function playBirthdayAudio() {
+  try {
+    await audio.play();
+    musicToggle.setAttribute("aria-pressed", "true");
+    musicToggle.setAttribute("aria-label", "Pause birthday song");
+  } catch (error) {
+    musicToggle.setAttribute("aria-pressed", "false");
+    musicToggle.setAttribute("aria-label", "Play birthday song");
+    console.warn("Birthday music could not be played. Check the audio file or browser playback settings.", error);
+  }
+}
+
 musicToggle.addEventListener("click", async () => {
   if (audio.paused) {
-    try {
-      await audio.play();
-      musicToggle.setAttribute("aria-pressed", "true");
-      musicToggle.setAttribute("aria-label", "Pause birthday song");
-    } catch (error) {
-      musicToggle.setAttribute("aria-pressed", "false");
-      musicToggle.setAttribute("aria-label", "Birthday song unavailable; add audio/song.mp3");
-      console.warn("Birthday music could not be played. Add audio/song.mp3 to enable it.", error);
-    }
+    await playBirthdayAudio();
   } else {
     audio.pause();
     musicToggle.setAttribute("aria-pressed", "false");
@@ -588,7 +594,7 @@ musicToggle.addEventListener("click", async () => {
   }
 });
 audio.addEventListener("error", () => {
-  musicToggle.title = "Add audio/song.mp3 to enable music";
+  musicToggle.title = "Birthday song could not be loaded: ./audio/favt_song.mp3";
 });
 
 renderQuotes();
